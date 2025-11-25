@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Profile - PetCare</title>
+    <link rel="stylesheet" href="clientprofile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-pet">Pet</span><span class="logo-care">Care</span>
+        </div>
+        <button class="btn-find-vet">Знайти ветеринара</button>
+        <div class="profile-section">
+            <img src="https://placehold.co/36x36" alt="Profile" class="profile-avatar">
+            <span class="profile-text">Ваш профіль</span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- User Profile Section -->
+        <section class="user-profile">
+            <div class="profile-image"></div>
+            <div class="profile-info">
+                <h1 class="profile-name">Марія Ткаченко</h1>
+                <p class="profile-email">somebody@gmail.com</p>
+                <p class="profile-location">Київ, Україна</p>
+            </div>
+        </section>
+
+        <!-- Upcoming Appointments Section -->
+        <section class="appointments-section">
+           <center><h2 class="section-title">Майбутні записи</h2></center>
+            <div class="appointments-list">
+                <div class="appointment-card">
+                    <span class="appointment-name">Ім'я Прізвище</span>
+                    <span class="appointment-time">10:00</span>
+                    <span class="appointment-date">11 вер</span>
+                </div>
+                <div class="appointment-card">
+                    <span class="appointment-name">Ім'я Прізвище</span>
+                    <span class="appointment-time">10:00</span>
+                    <span class="appointment-date">11 вер</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Favorites Section -->
+        <section class="favorites-section">
+            <div class="favorites-header">
+                <h2 class="section-title">Мої улюбленці</h2>
+                <button class="settings-btn">
+                    <img src="settings.svg" alt="Settings">
+                </button>
+            </div>
+            <div class="pets-grid">
+                <!-- Pet Card 1 -->
+                <div class="pet-card">
+                    <div class="pet-image"></div>
+                    <h3 class="pet-name">Мурчик</h3>
+                    <p class="pet-type">Кіт</p>
+                    <p class="pet-details"><span>Хлопчик</span> <span>3 роки</span></p>
+                    <button class="btn-find-doctor">Знайті лікаря</button>
+                </div>
+                <!-- Pet Card 2 -->
+               <div class="pet-card">
+                    <div class="pet-image"></div>
+                    <h3 class="pet-name">Мурчик</h3>
+                    <p class="pet-type">Кіт</p>
+                    <p class="pet-details"><span>Хлопчик</span> <span>3 роки</span></p>
+                    <button class="btn-find-doctor">Знайті лікаря</button>
+                </div>
+                <!-- Pet Card 3 -->
+                <div class="pet-card">
+                    <div class="pet-image"></div>
+                    <h3 class="pet-name">Мурчик</h3>
+                    <p class="pet-type">Кіт</p>
+                    <p class="pet-details"><span>Хлопчик</span> <span>3 роки</span></p>
+                    <button class="btn-find-doctor">Знайті лікаря</button>
+                </div>
+                <!-- Add Pet Card -->
+                <div class="pet-card add-pet-card">
+                    <img src="add_2.svg" alt="Add Pet">
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

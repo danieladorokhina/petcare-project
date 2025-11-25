@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: white;
+    color: black;
+}
+
+/* Header */
+.header {
+    width: 100%;
+    height: 56px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 200px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.logo-pet {
+    color: black;
+}
+
+.logo-care {
+    color: #5100FF;
+}
+
+.btn-find-vet {
+    padding: 8px 40px;
+    background: white;
+    border: 2px solid #5100FF;
+    border-radius: 12px;
+    color: #5100FF;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-find-vet:hover {
+    background: #5100FF;
+    color: white;
+}
+
+.profile-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+.profile-text {
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Main Content */
+.main-content {
+    padding: 100px 200px;
+}
+
+/* User Profile Section */
+.user-profile {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 68px;
+}
+
+.profile-image {
+    width: 153px;
+    height: 211px;
+    background: #D9D9D9;
+    border-radius: 12px;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.profile-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    margin-top: 16px;
+}
+
+.profile-email,
+.profile-location {
+    font-size: 16px;
+    font-weight: 400;
+    color: black;
+}
+
+/* Appointments Section */
+.appointments-section {
+    position: absolute;
+    right: 200px;
+    top: 156px;
+    width: 597px;
+    background: #F5F7FF;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 36px;
+}
+
+.appointments-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.appointment-card {
+    background: white;
+    border: 1px solid #919191;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.appointment-name {
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+    flex: 1;
+}
+
+.appointment-time {
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+}
+
+.appointment-date {
+    font-size: 20px;
+    font-weight: 500;
+    color: black;
+}
+
+/* Favorites Section */
+.favorites-section {
+    margin-top: 124px;
+}
+
+.favorites-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.settings-btn {
+    width: 40px;
+    height: 40px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.settings-btn svg {
+    width: 100%;
+    height: 100%;
+}
+
+.pets-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 242px);
+    gap: 24px;
+}
+
+/* Pet Card */
+.pet-card {
+    background: white;
+    border: 2px solid #C5C5C5;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.pet-image {
+    width: 194px;
+    height: 156px;
+    background: #D9D9D9;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.pet-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 6px;
+}
+
+.pet-type {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: 4px;
+}
+
+.pet-details {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: 16px;
+}
+
+.pet-details span:first-child {
+    margin-right: 8px;
+}
+
+.btn-find-doctor {
+    padding: 8px 40px;
+    background: #5100FF;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-find-doctor:hover {
+    background: #4000CC;
+}
+
+/* Add Pet Card */
+.add-pet-card {
+    border: 2px dashed #919191;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.add-pet-card:hover {
+    border-color: #5100FF;
+    background: #F5F7FF;
+}
+
+.add-pet-card svg {
+    width: 48px;
+    height: 48px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1440px) {
+    .header,
+    .main-content {
+        padding-left: 100px;
+        padding-right: 100px;
+    }
+    
+    .appointments-section {
+        right: 100px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .pets-grid {
+        grid-template-columns: repeat(3, 242px);
+    }
+    
+    .appointments-section {
+        position: relative;
+        right: auto;
+        top: auto;
+        margin-bottom: 40px;
+    }
+}
