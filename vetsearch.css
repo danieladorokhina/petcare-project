@@ -1,0 +1,301 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #F5F7FF;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 100px;
+}
+
+/* Header */
+.header {
+    background: white;
+    height: 56px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.logo-pet {
+    color: black;
+}
+
+.logo-care {
+    color: #5100FF;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.btn-find-vet {
+    background: white;
+    color: #5100FF;
+    border: 2px solid #5100FF;
+    border-radius: 12px;
+    padding: 8px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-find-vet:hover {
+    background: #5100FF;
+    color: white;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.profile-img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-text {
+    font-size: 18px;
+    font-weight: 500;
+    color: black;
+}
+
+/* Main Content */
+.main-content {
+    padding: 40px 0;
+}
+
+/* Search Section */
+.search-section {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.search-wrapper {
+    flex: 1;
+    position: relative;
+}
+
+.search-input {
+    width: 100%;
+    height: 56px;
+    padding: 16px 50px 16px 20px;
+    border: 1px solid #C5C5C5;
+    border-radius: 12px;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    background: white;
+    transition: border-color 0.3s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #5100FF;
+}
+
+.search-icon {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.btn-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 32px;
+    background: white;
+    border: 1px solid #C5C5C5;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-filter:hover {
+    border-color: #5100FF;
+    color: #5100FF;
+}
+
+.btn-filter:hover svg path {
+    stroke: #5100FF;
+}
+
+/* Veterinarians Grid */
+.vet-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+/* Vet Card */
+.vet-card {
+    background: white;
+    border: 1px solid #C5C5C5;
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.vet-card:hover {
+    box-shadow: 0 4px 12px rgba(81, 0, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.vet-image {
+    width: 100%;
+    height: 156px;
+    background: #D9D9D9;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.vet-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 8px;
+}
+
+.vet-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.status-text {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+}
+
+.status-indicator {
+    width: 8px;
+    height: 8px;
+    background: #00FF00;
+    border-radius: 50%;
+}
+
+.status-indicator.unavailable {
+    background: #FF0000;
+}
+
+.vet-address {
+    font-size: 14px;
+    font-weight: 400;
+    color: #666;
+    margin-bottom: 16px;
+}
+
+.btn-appointment {
+    width: 100%;
+    background: #5100FF;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 40px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-appointment:hover {
+    background: #4000CC;
+    transform: translateY(-1px);
+}
+
+.btn-appointment:active {
+    transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 1400px) {
+    .container {
+        padding: 0 60px;
+    }
+    
+    .vet-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 40px;
+    }
+    
+    .vet-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .header .container {
+        padding: 0 20px;
+    }
+    
+    .container {
+        padding: 0 20px;
+    }
+    
+    .profile-text {
+        display: none;
+    }
+    
+    .btn-find-vet {
+        padding: 8px 20px;
+        font-size: 16px;
+    }
+    
+    .vet-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .search-section {
+        flex-direction: column;
+    }
+}

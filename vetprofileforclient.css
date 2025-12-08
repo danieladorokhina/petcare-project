@@ -1,0 +1,399 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #F5F7FF;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+/* Header */
+.header {
+    background: white;
+    height: 56px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.logo-pet {
+    color: black;
+}
+
+.logo-care {
+    color: #5100FF;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.btn-find-vet {
+    background: white;
+    color: #5100FF;
+    border: 2px solid #5100FF;
+    border-radius: 12px;
+    padding: 8px 32px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-find-vet:hover {
+    background: #5100FF;
+    color: white;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.profile-img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-text {
+    font-size: 16px;
+    font-weight: 500;
+    color: black;
+}
+
+/* Main Content */
+.main-content {
+    padding: 60px 0;
+}
+
+/* Profile Section */
+.profile-section {
+    display: flex;
+    gap: 80px;
+    margin-bottom: 60px;
+}
+
+.profile-left {
+    display: flex;
+    gap: 32px;
+    flex: 1;
+}
+
+.vet-photo {
+    width: 163px;
+    height: 243px;
+    background: #D9D9D9;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.vet-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.vet-name {
+    font-size: 28px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 16px;
+}
+
+.vet-description {
+    font-size: 14px;
+    font-weight: 400;
+    color: #999;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.vet-email {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: 8px;
+}
+
+.vet-location {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+}
+
+/* Profile Right */
+.profile-right {
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.rating-price-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    gap: 40px;
+}
+
+.rating-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.rating-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.star-rating {
+    font-size: 60px;
+    line-height: 1;
+}
+
+.rating-number {
+    font-size: 48px;
+    font-weight: 700;
+    color: black;
+    line-height: 1;
+}
+
+.reviews-count {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+}
+
+.price-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.price {
+    font-size: 48px;
+    font-weight: 700;
+    color: black;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.price-label {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+}
+
+.btn-book {
+    width: 100%;
+    background: #5100FF;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 40px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-book:hover {
+    background: #4000CC;
+    transform: translateY(-1px);
+}
+
+.btn-book:active {
+    transform: translateY(0);
+}
+
+/* Sections */
+.about-section {
+    margin-bottom: 60px;
+}
+
+.section-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+    line-height: 1.6;
+    max-width: 750px;
+}
+
+/* Reviews Section */
+.reviews-section {
+    margin-bottom: 60px;
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.review-card {
+    background: white;
+    border: 1px solid #E0E0E0;
+    border-radius: 12px;
+    padding: 32px;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.review-left {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.reviewer-name {
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+}
+
+.verified-badge {
+    background: #E8E5FF;
+    color: #5100FF;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-block;
+    width: fit-content;
+}
+
+.review-rating {
+    font-size: 18px;
+    font-weight: 700;
+    color: black;
+}
+
+.review-text {
+    font-size: 14px;
+    font-weight: 400;
+    color: black;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+.review-date {
+    font-size: 14px;
+    font-weight: 400;
+    color: #999;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 40px;
+    }
+    
+    .profile-section {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 30px;
+    }
+    
+    .profile-section {
+        flex-direction: column;
+    }
+    
+    .profile-right {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .btn-book {
+        width: auto;
+        padding: 14px 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header .container {
+        padding: 0 20px;
+    }
+    
+    .container {
+        padding: 0 20px;
+    }
+    
+    .profile-text {
+        display: none;
+    }
+    
+    .btn-find-vet {
+        padding: 8px 20px;
+        font-size: 14px;
+    }
+    
+    .profile-left {
+        flex-direction: column;
+    }
+    
+    .vet-photo {
+        width: 100%;
+        height: 300px;
+    }
+    
+    .profile-right {
+        flex-direction: column;
+    }
+    
+    .btn-book {
+        width: 100%;
+    }
+}

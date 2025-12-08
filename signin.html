@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Увійти - PetCare</title>
+    <link rel="stylesheet" href="signin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Roboto:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="form-wrapper">
+            <h1 class="title">Увійти</h1>
+            
+            <form class="signin-form">
+                <div class="form-group">
+                    <label for="firstName" class="form-label">Ім'я</label>
+                    <input 
+                        type="text" 
+                        id="firstName" 
+                        class="form-input" 
+                        placeholder="Ваше ім'я"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName" class="form-label">Прізвище</label>
+                    <input 
+                        type="text" 
+                        id="lastName" 
+                        class="form-input" 
+                        placeholder="Ваше прізвище"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">Електронна пошта</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        class="form-input" 
+                        placeholder="Ваша електронна пошта"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password" class="form-label">Пароль</label>
+                    <div class="password-wrapper">
+                        <input 
+                            type="password" 
+                            id="password" 
+                            class="form-input" 
+                            placeholder="Ваш пароль"
+                        >
+                        <button type="button" class="toggle-password" aria-label="Показати пароль">
+                            <svg width="17" height="12" viewBox="0 0 17 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8.5 0C4.5 0 1.1 2.6 0 6C1.1 9.4 4.5 12 8.5 12C12.5 12 15.9 9.4 17 6C15.9 2.6 12.5 0 8.5 0ZM8.5 10C6.3 10 4.5 8.2 4.5 6C4.5 3.8 6.3 2 8.5 2C10.7 2 12.5 3.8 12.5 6C12.5 8.2 10.7 10 8.5 10ZM8.5 3.5C7.1 3.5 6 4.6 6 6C6 7.4 7.1 8.5 8.5 8.5C9.9 8.5 11 7.4 11 6C11 4.6 9.9 3.5 8.5 3.5Z" fill="#8C8C8C"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword" class="form-label">Повторіть пароль</label>
+                    <div class="password-wrapper">
+                        <input 
+                            type="password" 
+                            id="confirmPassword" 
+                            class="form-input" 
+                            placeholder="Ваш пароль"
+                        >
+                        <button type="button" class="toggle-password" aria-label="Показати пароль">
+                            <svg width="17" height="12" viewBox="0 0 17 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8.5 0C4.5 0 1.1 2.6 0 6C1.1 9.4 4.5 12 8.5 12C12.5 12 15.9 9.4 17 6C15.9 2.6 12.5 0 8.5 0ZM8.5 10C6.3 10 4.5 8.2 4.5 6C4.5 3.8 6.3 2 8.5 2C10.7 2 12.5 3.8 12.5 6C12.5 8.2 10.7 10 8.5 10ZM8.5 3.5C7.1 3.5 6 4.6 6 6C6 7.4 7.1 8.5 8.5 8.5C9.9 8.5 11 7.4 11 6C11 4.6 9.9 3.5 8.5 3.5Z" fill="#8C8C8C"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <a href="#" class="forgot-password">Забули пароль?</a>
+
+                <button type="submit" class="submit-btn">Увійти</button>
+
+                <div class="signup-link">
+                    <p>Ще не маєте акаунта?</p>
+                    <a href="#">Зареєструватися</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Toggle password visibility
+        document.querySelectorAll('.toggle-password').forEach(button => {
+            button.addEventListener('click', function() {
+                const input = this.parentElement.querySelector('input');
+                if (input.type === 'password') {
+                    input.type = 'text';
+                } else {
+                    input.type = 'password';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
