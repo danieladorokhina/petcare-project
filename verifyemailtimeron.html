@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Підтвердіть електронну пошту - PetCare</title>
+    <link rel="stylesheet" href="verifyemailtimeron.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-circles">
+     <img src="alternate_email.svg" alt="Alternate Email">
+    </div>
+
+    <div class="verify-container">
+        <h1 class="verify-title">Підтвердіть вашу електронну пошту</h1>
+        <p class="verify-description">
+            Введіть 6-значний код,<br>надісланий на вашу електронну пошту
+        </p>
+
+        <form class="verify-form">
+            <!-- Code Input Fields -->
+            <div class="code-inputs">
+                <input type="text" maxlength="1" class="code-input" aria-label="Digit 1">
+                <input type="text" maxlength="1" class="code-input" aria-label="Digit 2">
+                <input type="text" maxlength="1" class="code-input" aria-label="Digit 3">
+                <input type="text" maxlength="1" class="code-input" aria-label="Digit 4">
+                <input type="text" maxlength="1" class="code-input" aria-label="Digit 5">
+                <input type="text" maxlength="1" class="code-input" aria-label="Digit 6">
+            </div>
+
+            <!-- Timer -->
+            <div class="timer" id="timer">00:55</div>
+
+            <!-- Resend Button -->
+            <button type="button" class="btn-resend" id="resendBtn">Надіслати ще раз</button>
+        </form>
+    </div>
+
+    <script>
+        // Auto-focus next input
+        const inputs = document.querySelectorAll('.code-input');
+        
+        inputs.forEach((input, index) => {
+            input.addEventListener('input', (e) => {
+                if (e.target.value.length === 1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            });
+            
+            input.addEventListener('keydown', (e) => {
+                if (e.key === 'Backspace' && !e.target.value && index > 0) {
+                    inputs[index - 1].focus();
+                }
+            });
+
+            // Only allow numbers
+            input.addEventListener('keypress', (e) => {
+                if (!/[0-9]/.test(e.key)) {
+                    e.preventDefault();
+                }
+            });
+        });
+
+        // Timer functionality
+        let timeLeft = 55;
+        const timerElement = document.getElementById('timer');
+        const resendBtn = document.getElementById('resendBtn');
+        let timerInterval;
+
+        // Disable button initially
+        resendBtn.disabled = true;
+        resendBtn.style.opacity = '0.6';
+        resendBtn.style.cursor = 'not-allowed';
+
+        function updateTimer() {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            timerElement.textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+            
+            if (timeLeft > 0) {
+                timeLeft--;
+            } else {
+                clearInterval(timerInterval);
+                // Enable button when timer is over
+                resendBtn.disabled = false;
+                resendBtn.style.opacity = '1';
+                resendBtn.style.cursor = 'pointer';
+            }
+        }
+
+        // Start initial timer
+        timerInterval = setInterval(updateTimer, 1000);
+        updateTimer();
+
+        // Resend button - only works when timer is over
+        resendBtn.addEventListener('click', () => {
+            // Check if timer has reached 0
+            if (timeLeft <= 0) {
+                // Disable button again
+                resendBtn.disabled = true;
+                resendBtn.style.opacity = '0.6';
+                resendBtn.style.cursor = 'not-allowed';
+                
+                // Reset timer
+                timeLeft = 55;
+                clearInterval(timerInterval);
+                timerInterval = setInterval(updateTimer, 1000);
+                updateTimer();
+                
+                // Clear inputs
+                inputs.forEach(input => input.value = '');
+                inputs[0].focus();
+                
+                // Show notification (optional)
+                alert('Код надіслано повторно!');
+            }
+        });
+    </script>
+</body>
+</html>
